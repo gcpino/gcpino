@@ -5,6 +5,8 @@ scientific computing, and machine learning. Based in Spain.
 
 **Stack:** C, C++, Rust, Python / PyTorch, Linux
 
+*Projects below are architected, specified, and verified by me; implemented with AI coding agents.*
+
 ## Selected work
 
 ### Computational Physics & ML
