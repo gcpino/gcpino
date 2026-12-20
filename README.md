@@ -15,11 +15,6 @@ scientific computing, and machine learning. Based in Spain.
 - [c-infer](https://github.com/gcpino/c-infer) — dependency-free neural network inference engine in C11 with PyTorch exporter and parity tests.
 - [PINN](https://github.com/gcpino/PINN) — physics-informed neural network for the 1D heat equation, validated against the analytical Fourier solution.
 
-### Cryptography & Networking
-
-- [c-xwing](https://github.com/gcpino/c-xwing) — freestanding C11 X-Wing (`ML-KEM-768 + X25519`) hybrid post-quantum KEM, zero allocation, verified against NIST ACVP / IETF KATs and `dudect`.
-- [c-esp](https://github.com/gcpino/c-esp) — freestanding zero-allocation IPsec ESP data-plane and RFC 7296 IKEv2 control plane in C11 with `c-xwing` post-quantum key exchange and live strongSwan interop.
-
 ### Systems & Storage
 
 - [spsc](https://github.com/gcpino/spsc) — cache-line-aligned lock-free SPSC ring buffer in Rust (498 Mops/s, zero hot-path allocation).
